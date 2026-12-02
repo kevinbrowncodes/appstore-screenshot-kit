@@ -39,6 +39,9 @@ struct Device {
         // iPhone Duo inner display, opened (landscape). Apple's API display
         // type is undocumented, so these upload by hand in App Store Connect.
         Device(id: "duo-inner", name: "iPhone Duo inner display (open)", width: 2853, height: 2007, kind: .phone, required: false),
+        // iPhone Duo cover display, closed (portrait): the same screenshot slot as
+        // the inner display (APP_IPHONE_DUO), so a Duo set can mix both.
+        Device(id: "duo-outer", name: "iPhone Duo cover display (closed)", width: 1398, height: 2034, kind: .phone, required: false),
         Device(id: "iphone-6.7", name: "iPhone 6.7\" (14/15 Plus, Pro Max)", width: 1290, height: 2796, kind: .phone, required: false),
         Device(id: "iphone-6.5", name: "iPhone 6.5\" (11 Pro Max, XS Max)", width: 1284, height: 2778, kind: .phone, required: false),
         Device(id: "iphone-6.3", name: "iPhone 6.3\" (16/17 Pro)", width: 1206, height: 2622, kind: .phone, required: false),
